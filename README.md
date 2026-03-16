@@ -118,16 +118,4 @@ http://localhost:8501
 
 ---
 
-# Future Improvements
 
-- Add logo generation
-- Add multiple poster templates
-- Allow custom color palettes
-- Add social media export formats
-- Deploy on cloud platforms
-
----
-
-# License
-
-This project is open source and available under the MIT License.
