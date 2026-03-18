@@ -175,7 +175,7 @@ Color Palette:
 st.markdown("</div>", unsafe_allow_html=True)
 
 # -------------------------
-# Branding Result
+# Branding Result here
 # -------------------------
 
 if "branding" in st.session_state:
@@ -216,7 +216,7 @@ Design rules:
 - One short tagline at the very bottom with large padding from bottom edge
 - All text must be at least 100px away from any edge
 - Wide empty margins on all 4 sides
-- Square composition, all elements fit comfortably inside
+- Square composition  all elements fit comfortably inside
 - Minimal modern advertisement layout
 - Professional studio lighting
 - Do not place any element touching or near the border
